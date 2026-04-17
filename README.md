@@ -10,7 +10,7 @@ Repositorio de skills reutilizables desarrolladas por el semillero de investigac
 
 > ☝️ ¿No encuentras lo que buscas? Revisa la [guía de contribución](CONTRIBUTING.md) y agrega tu propia skill.
 
-## 🗂️ Estructura del Repositorio
+## Estructura del Repositorio
 
 ```
 Skills/

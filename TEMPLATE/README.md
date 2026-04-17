@@ -77,4 +77,4 @@ nombre-de-la-skill/
 
 ---
 
-*Skill desarrollada en el Semillero de Investigación — [WorkInn Lab](https://github.com/workinnlab)*
+*Skill desarrollada en el Semillero de Investigación — [INGENIATEC](https://github.com/workinnlab)*

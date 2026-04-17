@@ -1,4 +1,4 @@
-# 🏗️ ArquiProject
+# ArquiProject
 
 > Asistente metodológico para formular, revisar, corregir y estructurar proyectos de ingeniería usando una metodología de 4 objetivos.
 
