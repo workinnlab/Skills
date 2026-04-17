@@ -60,10 +60,9 @@ Muestra un caso de uso concreto con entrada y salida esperada.
 ```
 nombre-de-la-skill/
 ├── README.md          # Esta documentación
-├── src/               # Código fuente
-│   └── ...
-└── examples/          # Ejemplos de uso
-    └── ...
+├── SKILL.md           # Prompt principal o instrucciones (si aplica)
+├── agents/            # Configuraciones de agente YAML/JSON (opcional)
+└── references/        # Archivos metodológicos o de soporte
 ```
 
 ## Autor(es)

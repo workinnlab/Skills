@@ -30,15 +30,16 @@ Abre `skills/nombre-de-tu-skill/README.md` y llena todas las secciones de la pla
 - **Ejemplo rápido** — Entrada y salida esperada
 - **Autor(es)** — Nombre, rol y contacto
 
-### 4. Agrega tu código
+### 4. Agrega los archivos de tu skill
 
-Organiza los archivos dentro de tu carpeta:
+Organiza los archivos dentro de tu carpeta basándote en la estructura del asistente/skill:
 
 ```
 skills/nombre-de-tu-skill/
 ├── README.md       # Documentación (obligatorio)
-├── src/            # Código fuente
-└── examples/       # Ejemplos de uso
+├── SKILL.md        # Prompt principal o instrucciones (si aplica)
+├── agents/         # Configuraciones de agente YAML/JSON (opcional)
+└── references/     # Archivos metodológicos o de soporte
 ```
 
 ### 5. Actualiza el README principal
