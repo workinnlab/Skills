@@ -21,7 +21,10 @@ Skills/
 │   └── README.md
 └── skills/                ← Todas las skills del semillero
     ├── arquiproject/
-    │   └── SKILL.md
+    │   ├── README.md
+    │   ├── SKILL.md
+    │   ├── agents/
+    │   └── references/
     └── ejemplo-python-api/
         └── README.md
 ```
